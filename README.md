@@ -36,9 +36,8 @@ dependencies: [
 ]
 ```
 
-> Replace `<version>` with a tag from this repository (listed under **Tags**
-> or **Releases**). Prerelease tags carry a `-beta.N` suffix, where `N` is
-> the prerelease number.
+> Replace `<version>` with a tag from this repository (listed under **Tags**).
+> Prerelease tags carry a `-beta.N` suffix, where `N` is the prerelease number.
 
 Then add `Yodo1MasFull` to your target:
 
@@ -83,7 +82,6 @@ as well.
 | Network | Package repository |
 |---------|--------------------|
 | AppLovin | `MAS-Swift-Package-AppLovin` |
-| Aurion11 | `MAS-Swift-Package-Aurion11` |
 | BidMachine | `MAS-Swift-Package-BidMachine` |
 | Bigo Ads | `MAS-Swift-Package-Bigo` |
 | DT Exchange (Fyber) | `MAS-Swift-Package-Fyber` |
